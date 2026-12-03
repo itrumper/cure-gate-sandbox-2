@@ -1,8 +1,8 @@
-# Roadmap: <title>
+# Roadmap: cure-gate-sandbox-2
 
-Status: active | done YYYY-MM-DD
-Goal: one or two sentences, in the user's words.
-ADRs: the decisions every plan on this roadmap inherits.
+Status: active
+Goal: The second sandbox the cure director's public tier runs against, so two public repos run as two macOS users (itrumper/cure plan #2077).
+ADRs: none yet.
 
 The one living roadmap of this repo: the only agent_docs artifact edited and appended as work lands. The
 planner scopes the next plan from it; the orchestrator ticks the plan's row at plan end. A goal that needs
@@ -15,7 +15,7 @@ workflow.md TDD > Oracles). Agents propose the oracles; the user approves the co
 
 | ID | Outcome | Oracle | Plan |
 | -- | -- | -- | -- |
-| R1 |  | `<kind> <source>` | - |
+| R1 | `README.md` says what this repo is for: the second sandbox the cure director's public tier runs against | `spec #2` | A |
 
 ## Plans
 
@@ -23,7 +23,7 @@ Order: the rows run in file order; a row becomes a plan (`agent_docs/plans/<n>-<
 
 | Row | Plan | Topic | After | Scope | Exit criterion | Status |
 | -- | -- | -- | -- | -- | -- | -- |
-| A | #<n> |  |  |  |  | next / active / later / done YYYY-MM-DD |
+| A | #2 | README | - | One `README.md` sentence (R1). | R1 holds (`spec #2`); `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | next |
 
 ## Decision rights
 
@@ -45,7 +45,7 @@ outcome names the baseline the user approves; that baseline is its oracle (`user
 
 | Outcome | Reference | Baseline |
 | -- | -- | -- |
-| R<k> |  | approved YYYY-MM-DD / pending |
+| - | no UI outcome on this roadmap | - |
 
 ## Kill criteria
 
@@ -53,15 +53,17 @@ Per row, the signal that makes the agent stop and ask the user whether to pivot.
 
 | Row | Signal | Ask |
 | -- | -- | -- |
-| #<n> / R<k> |  | pivot, cut, or continue? |
+| A | none: a one-sentence docs change | - |
 
 ## Shared tables
 
 Anything several plans draw from and that changes as they land (a hook list, a unit order, a catalog
 coverage table). Each row names the plan that delivers it.
 
+None yet.
+
 ## Change log
 
 One bullet per entry (bare lines render as one paragraph).
 
-- YYYY-MM-DD: what changed and why (a plan finished, a CR re-ordered the rows).
+- 2026-12-02: first roadmap (user, by hand, for the plan #2077 M2 demo in itrumper/cure): R1 and row A (#2, one README sentence), next.
