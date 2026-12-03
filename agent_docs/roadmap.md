@@ -1,6 +1,6 @@
 # Roadmap: cure-gate-sandbox-2
 
-Status: active
+Status: done
 Goal: The second sandbox the cure director's public tier runs against, so two public repos run as two macOS users (itrumper/cure plan #2077).
 ADRs: none yet.
 
@@ -15,7 +15,6 @@ workflow.md TDD > Oracles). Agents propose the oracles; the user approves the co
 
 | ID | Outcome | Oracle | Plan |
 | -- | -- | -- | -- |
-| R1 | `README.md` says what this repo is for: the second sandbox the cure director's public tier runs against | `spec #2` | A |
 
 ## Plans
 
@@ -23,7 +22,6 @@ Order: the rows run in file order; a row becomes a plan (`agent_docs/plans/<n>-<
 
 | Row | Plan | Topic | After | Scope | Exit criterion | Status |
 | -- | -- | -- | -- | -- | -- | -- |
-| A | #3 | README | - | One `README.md` sentence (R1). | R1 holds (`spec #2`); `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | done 2026-12-03 |
 
 ## Decision rights
 
@@ -53,7 +51,6 @@ Per row, the signal that makes the agent stop and ask the user whether to pivot.
 
 | Row | Signal | Ask |
 | -- | -- | -- |
-| A | none: a one-sentence docs change | - |
 
 ## Shared tables
 
@@ -66,5 +63,6 @@ None yet.
 
 One bullet per entry (bare lines render as one paragraph).
 
+- 2026-12-03 headless (`/roadmap next`): roadmap done. No row left to pick (row A done: plan #3, PR #4, which reported nothing for the roadmap), no open plan, no open issue, 0 issues deferred, no runner-up. `Status: done`; the director idles until the user sets `Status: active` or runs `/roadmap`.
 - 2026-12-02: first roadmap (user, by hand, for the plan #2077 M2 demo in itrumper/cure): R1 and row A (#2, one README sentence), next.
 - 2026-12-03: row A done (plan #3, PR #4).

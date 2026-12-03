@@ -4,16 +4,19 @@
 
 | Row | Plan | Topic | After | Scope | Exit criterion | Status |
 | -- | -- | -- | -- | -- | -- | -- |
+| A | #3 | README | - | One `README.md` sentence (R1). | R1 holds (`spec #2`); `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | done 2026-12-03 |
 
 ## Done outcomes
 
 | ID | Outcome | Oracle | Plan |
 | -- | -- | -- | -- |
+| R1 | `README.md` says what this repo is for: the second sandbox the cure director's public tier runs against | `spec #2` | A |
 
 ## Done kill criteria
 
 | Row | Signal | Ask |
 | -- | -- | -- |
+| A | none: a one-sentence docs change | - |
 
 ## Change log
 
