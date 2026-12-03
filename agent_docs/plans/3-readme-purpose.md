@@ -49,6 +49,8 @@ No ADR relied on or written: there is no real alternative to decide. No core cha
 
 ### M1: README says what the repo is for GitHub: `P3 M1: README says what the repo is for`
 
+Done 2026-12-03: ticked after review round 1 (`0 blocking`, PR #4).
+
 Demo: on the plan branch, `grep -cxF "<S>" README.md` prints `1`, and `git diff --name-only main...HEAD` prints only `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/3-readme-purpose.md`. Proves: O1
 
 | Issue | Work item | Approach | Files | Test | After |
@@ -67,3 +69,4 @@ One bullet per entry (bare lines render as one paragraph).
 - 2026-12-02 headless: O1's acceptance test is a command (a whole-line grep for the sentence plus the diff's path list) instead of a test file, because the row's exit criterion admits no test path; oracle `spec #2` taken from the roadmap's Oracle column (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan).
 - 2026-12-02 headless: plan critic (fable) found 0 blocking, 5 minor; all applied: red step recorded, the whole sentence checked (`grep -cxF`) instead of a phrase, the sentence quoted literally (S) so the rewording risk is gone, the Approach cell trimmed, and the cross-repo plan written `itrumper/cure#2077` in this file (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan).
 - 2026-12-02 headless: plan approved, no contested Approach cell (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan).
+- 2026-12-03 headless: M1 accepted: O1's oracle is a machine command (`spec #2`), run green on the pushed head (grep prints `1`; the diff lists only `README.md`, `agent_docs/roadmap.md`, `agent_docs/plans/3-readme-purpose.md`); no `user` oracle, no `proposed` ADR (row: milestone acceptance within the plan).
