@@ -23,7 +23,7 @@ Order: the rows run in file order; a row becomes a plan (`agent_docs/plans/<n>-<
 
 | Row | Plan | Topic | After | Scope | Exit criterion | Status |
 | -- | -- | -- | -- | -- | -- | -- |
-| A | #3 | README | - | One `README.md` sentence (R1). | R1 holds (`spec #2`); `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | active |
+| A | #3 | README | - | One `README.md` sentence (R1). | R1 holds (`spec #2`); `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | done 2026-12-03 |
 
 ## Decision rights
 
@@ -67,3 +67,4 @@ None yet.
 One bullet per entry (bare lines render as one paragraph).
 
 - 2026-12-02: first roadmap (user, by hand, for the plan #2077 M2 demo in itrumper/cure): R1 and row A (#2, one README sentence), next.
+- 2026-12-03: row A done (plan #3, PR #4).

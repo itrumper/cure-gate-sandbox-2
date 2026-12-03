@@ -1,6 +1,6 @@
 # Plan #3: README says what this repo is for
 
-Status: approved 2026-12-02
+Status: done 2026-12-03
 Branch: `plan/3-readme-purpose` PR: the draft PR that closes #3 Depends on: none Roadmap: `agent_docs/roadmap.md`, row A
 Course check: none — a one-milestone plan. Switch signal: none (a one-sentence docs change; the roadmap's kill criterion for row A is none)
 
@@ -70,3 +70,6 @@ One bullet per entry (bare lines render as one paragraph).
 - 2026-12-02 headless: plan critic (fable) found 0 blocking, 5 minor; all applied: red step recorded, the whole sentence checked (`grep -cxF`) instead of a phrase, the sentence quoted literally (S) so the rewording risk is gone, the Approach cell trimmed, and the cross-repo plan written `itrumper/cure#2077` in this file (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan).
 - 2026-12-02 headless: plan approved, no contested Approach cell (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan).
 - 2026-12-03 headless: M1 accepted: O1's oracle is a machine command (`spec #2`), run green on the pushed head (grep prints `1`; the diff lists only `README.md`, `agent_docs/roadmap.md`, `agent_docs/plans/3-readme-purpose.md`); no `user` oracle, no `proposed` ADR (row: milestone acceptance within the plan).
+- 2026-12-03 headless: `CLAUDE.md` commands re-verified: `scripts/check.sh` green (run by `scripts/push.sh`), `scripts/check.sh --fast` green, `.githooks/` exists for `git config core.hooksPath .githooks`; Setup and Tests are still blank (no code yet).
+- 2026-12-03 headless: plan done; roadmap row A marked done.
+- 2026-12-03 headless: merge through merge.sh (row: Merge a plan PR that `director/merge.sh` accepts).
