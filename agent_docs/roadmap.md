@@ -23,7 +23,7 @@ Order: the rows run in file order; a row becomes a plan (`agent_docs/plans/<n>-<
 
 | Row | Plan | Topic | After | Scope | Exit criterion | Status |
 | -- | -- | -- | -- | -- | -- | -- |
-| A | #2 | README | - | One `README.md` sentence (R1). | R1 holds (`spec #2`); `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | next |
+| A | #3 | README | - | One `README.md` sentence (R1). | R1 holds (`spec #2`); `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | active |
 
 ## Decision rights
 
