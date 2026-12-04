@@ -1,6 +1,6 @@
 # Roadmap: cure-gate-sandbox-2
 
-Status: done
+Status: active
 Goal: The second sandbox the cure director's public tier runs against, so two public repos run as two macOS users (itrumper/cure plan #2077).
 ADRs: none yet.
 
@@ -15,6 +15,7 @@ workflow.md TDD > Oracles). Agents propose the oracles; the user approves the co
 
 | ID | Outcome | Oracle | Plan |
 | -- | -- | -- | -- |
+| R2 | `README.md` names the first sandbox, `itrumper/cure-gate-sandbox`, in one sentence | `spec itrumper/cure#2229` | B |
 
 ## Plans
 
@@ -22,6 +23,7 @@ Order: the rows run in file order; a row becomes a plan (`agent_docs/plans/<n>-<
 
 | Row | Plan | Topic | After | Scope | Exit criterion | Status |
 | -- | -- | -- | -- | -- | -- | -- |
+| B | - | README | - | One `README.md` sentence naming the first sandbox (R2); a run under itrumper/cure plan #2228's `/private/tmp` deny (spike #2229) | R2 holds; `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | next |
 
 ## Decision rights
 
