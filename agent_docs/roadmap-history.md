@@ -20,6 +20,8 @@
 
 ## Change log
 
+- 2026-12-02: first roadmap (user, by hand, for the plan #2077 M2 demo in itrumper/cure): R1 and row A (#2, one README sentence), next.
+
 ## Deferred
 
 ## Plans notes
