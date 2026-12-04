@@ -20,6 +20,7 @@
 
 ## Change log
 
+- 2026-12-03 headless (`/roadmap next`): roadmap done. No row left to pick (row A done: plan #3, PR #4, which reported nothing for the roadmap), no open plan, no open issue, 0 issues deferred, no runner-up. `Status: done`; the director idles until the user sets `Status: active` or runs `/roadmap`.
 - 2026-12-03: row A done (plan #3, PR #4).
 - 2026-12-02: first roadmap (user, by hand, for the plan #2077 M2 demo in itrumper/cure): R1 and row A (#2, one README sentence), next.
 
