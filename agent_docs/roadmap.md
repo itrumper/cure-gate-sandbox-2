@@ -23,7 +23,7 @@ Order: the rows run in file order; a row becomes a plan (`agent_docs/plans/<n>-<
 
 | Row | Plan | Topic | After | Scope | Exit criterion | Status |
 | -- | -- | -- | -- | -- | -- | -- |
-| B | - | README | - | One `README.md` sentence naming the first sandbox (R2); a run under itrumper/cure plan #2228's `/private/tmp` deny (spike #2229) | R2 holds; `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | next |
+| B | #5 | README | - | One `README.md` sentence naming the first sandbox (R2); a run under itrumper/cure plan #2228's `/private/tmp` deny (spike #2229) | R2 holds; `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | active |
 
 ## Decision rights
 
