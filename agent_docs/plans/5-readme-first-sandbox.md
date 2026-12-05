@@ -1,6 +1,6 @@
 # Plan #5: README names the first sandbox
 
-Status: approved 2026-12-04
+Status: done 2026-12-05
 Branch: `plan/5-readme-first-sandbox` PR: the draft PR that closes #5 Depends on: none Roadmap: `agent_docs/roadmap.md`, row B
 Course check: none — a one-milestone plan. Switch signal: none (a one-sentence docs change; the roadmap names no kill criterion for row B)
 
@@ -75,3 +75,6 @@ One bullet per entry (bare lines render as one paragraph).
 - 2026-12-04 headless: plan critic (fable) found 0 blocking, 6 minor; all applied: S goes on the next line in the same paragraph (no blank line), the cross-repo plan written itrumper/cure#2228, a Constraint keeps `roadmap-archive.sh` off the branch and re-runs the diff check after the done commit, the Problem no longer claims the `/tmp` deny as a result, the sandbox name checked with `git ls-remote` (exit 0 today; the item's stop condition rather than a course switch signal, since a one-milestone plan has no course check), and the Test cell spells out both greps (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan).
 - 2026-12-04 headless: plan approved, no contested Approach cell (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan).
 - 2026-12-05 headless: M1 accepted: O1's oracle is a machine command (`spec itrumper/cure#2229`), run green on the pushed head (grep prints `1`; the diff lists only `README.md`, `agent_docs/roadmap.md`, `agent_docs/plans/5-readme-first-sandbox.md`); no `user` oracle, no `proposed` ADR (row: milestone acceptance within the plan).
+- 2026-12-05 headless: `CLAUDE.md` commands re-verified on the pushed head: `scripts/check.sh` (start, and the full gate in each `scripts/push.sh`) and `scripts/check.sh --fast` both green (`no code yet`); Setup and Tests are still blank placeholders, left alone (core, a Non-goal).
+- 2026-12-05 headless: plan done; roadmap row B marked done (row: milestone acceptance within the plan).
+- 2026-12-05 headless: merge through merge.sh (row: Merge a plan PR that `director/merge.sh` accepts).
