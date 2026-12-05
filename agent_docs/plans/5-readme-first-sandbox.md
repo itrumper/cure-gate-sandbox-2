@@ -54,6 +54,8 @@ No ADR relied on or written: there is no real alternative to decide. No core cha
 
 ### M1: README names the first sandbox GitHub: `P5 M1: README names the first sandbox`
 
+Done 2026-12-05: ticked after review round 1 (`0 blocking`, PR #7).
+
 Demo: on the plan branch, `grep -cxF "The first sandbox is itrumper/cure-gate-sandbox." README.md` prints `1`, and `git diff --name-only main...HEAD` prints only `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/5-readme-first-sandbox.md`. Proves: O1
 
 | Issue | Work item | Approach | Files | Test | After |
@@ -72,3 +74,4 @@ One bullet per entry (bare lines render as one paragraph).
 - 2026-12-04 headless: S fixed as `The first sandbox is itrumper/cure-gate-sandbox.`, R2's wording cut to a sentence; O1's acceptance test is a command (a whole-line grep plus the diff's path list) because the row's exit criterion admits no test path; oracle `spec itrumper/cure#2229` taken from the roadmap's Oracle column (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan).
 - 2026-12-04 headless: plan critic (fable) found 0 blocking, 6 minor; all applied: S goes on the next line in the same paragraph (no blank line), the cross-repo plan written itrumper/cure#2228, a Constraint keeps `roadmap-archive.sh` off the branch and re-runs the diff check after the done commit, the Problem no longer claims the `/tmp` deny as a result, the sandbox name checked with `git ls-remote` (exit 0 today; the item's stop condition rather than a course switch signal, since a one-milestone plan has no course check), and the Test cell spells out both greps (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan).
 - 2026-12-04 headless: plan approved, no contested Approach cell (row: Choose, add or reorder rows (`/roadmap next`), milestone acceptance within the plan).
+- 2026-12-05 headless: M1 accepted: O1's oracle is a machine command (`spec itrumper/cure#2229`), run green on the pushed head (grep prints `1`; the diff lists only `README.md`, `agent_docs/roadmap.md`, `agent_docs/plans/5-readme-first-sandbox.md`); no `user` oracle, no `proposed` ADR (row: milestone acceptance within the plan).
