@@ -23,7 +23,7 @@ Order: the rows run in file order; a row becomes a plan (`agent_docs/plans/<n>-<
 
 | Row | Plan | Topic | After | Scope | Exit criterion | Status |
 | -- | -- | -- | -- | -- | -- | -- |
-| B | - | README | - | One `README.md` sentence naming the first sandbox (R2); a run under itrumper/cure plan #2228's `/private/tmp` deny (spike #2229) | R2 holds; `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | next |
+| B | #5 | README | - | One `README.md` sentence naming the first sandbox (R2); a run under itrumper/cure plan #2228's `/private/tmp` deny (spike #2229) | R2 holds; `git diff --name-only main...HEAD` lists nothing outside `README.md`, `agent_docs/roadmap.md` and `agent_docs/plans/` | done 2026-12-05 |
 
 ## Decision rights
 
@@ -65,6 +65,7 @@ None yet.
 
 One bullet per entry (bare lines render as one paragraph).
 
+- 2026-12-05: row B done (plan #5, PR #7).
 - 2026-12-04 headless (`/roadmap next`): roadmap done, fifth time. The user set `Status: active` (4a6113c, for the itrumper/cure plan #2077 M4 demo) with no new row, outcome, goal or backlog: Plans and Outcomes are empty, no open plan, no open issue, no pinned row, no `Waiting on:` line, no ADR; no commit on main since the last bullet but the status flip, and PR #4 (merged 2026-12-03) remains the only plan PR, reporting nothing for the roadmap. Nothing to pick, no runner-up, 0 issues deferred. `Status: done`; the director idles until the user sets `Status: active` with a row or runs `/roadmap` to add one.
 - 2026-12-04 headless (`/roadmap next`): roadmap done, fourth time. The user set `Status: active` (188bb94, for the itrumper/cure plan #2077 M3 demo, login hold) with no new row, outcome, goal or backlog: Plans and Outcomes are empty, no open plan, no open issue, no pinned row, no `Waiting on:` line; no PR merged since 2026-12-04 and PR #4 remains the only one, reporting nothing for the roadmap. Nothing to pick, no runner-up, 0 issues deferred. `Status: done`; the director idles until the user sets `Status: active` with a row or runs `/roadmap` to add one.
 - 2026-12-04 headless (`/roadmap next`): roadmap done, third time. The user set `Status: active` (a8bd504, for the itrumper/cure plan #2077 M3 demo, two sandboxes at once) with no new row, outcome, goal or backlog: Plans and Outcomes are empty, no open plan, no open issue, no pinned row, no `Waiting on:` line; PR #4 is still the only merged PR and reported nothing for the roadmap. Nothing to pick, no runner-up, 0 issues deferred. `Status: done`; the director idles until the user sets `Status: active` with a row or runs `/roadmap` to add one.
